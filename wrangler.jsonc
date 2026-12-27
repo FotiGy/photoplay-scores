@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "photoplay-scores",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  // No id: Cloudflare makes the database on the first deploy.
+  "d1_databases": [{ "binding": "DB", "database_name": "photoplay-scores","database_id": "a43932f5-d2d5-4795-829e-ee7535c4de2c" }]
+}
